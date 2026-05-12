@@ -37,6 +37,9 @@ public class OpenApiConfig {
                                 .url("https://opensource.org/licenses/MIT")))
                 .servers(List.of(
                         new Server()
+                                .url("https://sample-production-b996.up.railway.app")
+                                .description("Production server"),
+                        new Server()
                                 .url("http://localhost:8080")
                                 .description("Local development server")));
     }
